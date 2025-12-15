@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "1765465326.308754",
+    "level": "warning",
+    "message": "用户登录失败：用户名 1 不存在",
+    "timestamp": "2025-12-11T23:02:06.308813",
+    "username": null
+  },
+  {
+    "id": "1765465337.774834",
+    "level": "info",
+    "message": "用户 1 注册成功",
+    "timestamp": "2025-12-11T23:02:17.774839",
+    "username": "1"
+  },
+  {
+    "id": "1765465340.208606",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:02:20.208611",
+    "username": null
+  },
+  {
+    "id": "1765465824.910637",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:10:24.910642",
+    "username": null
+  },
+  {
+    "id": "1765465954.16029",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:12:34.160295",
+    "username": null
+  },
+  {
+    "id": "1765466354.581817",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:19:14.581822",
+    "username": null
+  },
+  {
+    "id": "1765466595.364654",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:23:15.364659",
+    "username": null
+  },
+  {
+    "id": "1765466608.638089",
+    "level": "info",
+    "message": "用户 1 更新了待办事项：购买生活用品",
+    "timestamp": "2025-12-11T23:23:28.638098",
+    "username": "1"
+  },
+  {
+    "id": "1765466608.638809",
+    "level": "info",
+    "message": "用户 1 完成了待办事项：购买生活用品",
+    "timestamp": "2025-12-11T23:23:28.638815",
+    "username": "1"
+  },
+  {
+    "id": "1765466853.417202",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:27:33.417207",
+    "username": null
+  },
+  {
+    "id": "1765466887.301282",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:28:07.301287",
+    "username": null
+  },
+  {
+    "id": "1765467119.329978",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:31:59.329983",
+    "username": null
+  },
+  {
+    "id": "1765467569.958114",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:39:29.958118",
+    "username": null
+  },
+  {
+    "id": "1765468654.959211",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:57:34.959215",
+    "username": null
+  },
+  {
+    "id": "1765468711.306582",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-11T23:58:31.306587",
+    "username": null
+  },
+  {
+    "id": "1765469050.286805",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T00:04:10.286809",
+    "username": null
+  },
+  {
+    "id": "1765469395.753475",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T00:09:55.753480",
+    "username": null
+  },
+  {
+    "id": "1765527740.025241",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:22:20.025246",
+    "username": null
+  },
+  {
+    "id": "1765527886.372579",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:24:46.372584",
+    "username": null
+  },
+  {
+    "id": "1765528069.624251",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:27:49.624257",
+    "username": null
+  },
+  {
+    "id": "1765528122.841708",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:28:42.841713",
+    "username": null
+  },
+  {
+    "id": "1765528278.415161",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:31:18.415165",
+    "username": null
+  },
+  {
+    "id": "1765528342.06317",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:32:22.063174",
+    "username": null
+  },
+  {
+    "id": "1765528495.016972",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:34:55.016977",
+    "username": null
+  },
+  {
+    "id": "1765528518.198654",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:35:18.198660",
+    "username": null
+  },
+  {
+    "id": "1765528618.774182",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:36:58.774187",
+    "username": null
+  },
+  {
+    "id": "1765528705.309035",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T16:38:25.309040",
+    "username": null
+  },
+  {
+    "id": "1765530146.185609",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:02:26.185614",
+    "username": null
+  },
+  {
+    "id": "1765530319.107538",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:05:19.107543",
+    "username": null
+  },
+  {
+    "id": "1765530451.717485",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:07:31.717490",
+    "username": null
+  },
+  {
+    "id": "1765530481.105202",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:08:01.105207",
+    "username": null
+  },
+  {
+    "id": "1765530554.423106",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:09:14.423111",
+    "username": null
+  },
+  {
+    "id": "1765530831.021137",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:13:51.021142",
+    "username": null
+  },
+  {
+    "id": "1765531248.018438",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:20:48.018442",
+    "username": null
+  },
+  {
+    "id": "1765531744.565815",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:29:04.565820",
+    "username": null
+  },
+  {
+    "id": "1765532063.203493",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:34:23.203498",
+    "username": null
+  },
+  {
+    "id": "1765532266.138009",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T17:37:46.138014",
+    "username": null
+  },
+  {
+    "id": "1765532662.015986",
+    "level": "info",
+    "message": "用户 test_user 注册成功",
+    "timestamp": "2025-12-12T17:44:22.015995",
+    "username": "test_user"
+  },
+  {
+    "id": "1765532662.205206",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T17:44:22.205210",
+    "username": null
+  },
+  {
+    "id": "1765532723.539481",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T17:45:23.539499",
+    "username": "test_user"
+  },
+  {
+    "id": "1765532723.722276",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T17:45:23.722280",
+    "username": null
+  },
+  {
+    "id": "1765532759.889441",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T17:45:59.889459",
+    "username": "test_user"
+  },
+  {
+    "id": "1765532760.070642",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T17:46:00.070646",
+    "username": null
+  },
+  {
+    "id": "1765532833.225612",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T17:47:13.225630",
+    "username": "test_user"
+  },
+  {
+    "id": "1765532833.416836",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T17:47:13.416840",
+    "username": null
+  },
+  {
+    "id": "1765534726.498883",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:18:46.498888",
+    "username": null
+  },
+  {
+    "id": "1765534760.368863",
+    "level": "info",
+    "message": "用户 1 创建了新日程：买菜",
+    "timestamp": "2025-12-12T18:19:20.368875",
+    "username": "1"
+  },
+  {
+    "id": "1765535109.974282",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:25:09.974286",
+    "username": null
+  },
+  {
+    "id": "1765535276.333937",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:27:56.333942",
+    "username": null
+  },
+  {
+    "id": "1765535278.017176",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T18:27:58.017186",
+    "username": null
+  },
+  {
+    "id": "1765535545.680208",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:32:25.680214",
+    "username": null
+  },
+  {
+    "id": "1765535791.782653",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:36:31.782658",
+    "username": null
+  },
+  {
+    "id": "1765535890.32656",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:38:10.326564",
+    "username": null
+  },
+  {
+    "id": "1765535918.129365",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:38:38.129369",
+    "username": null
+  },
+  {
+    "id": "1765536088.097574",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:41:28.097578",
+    "username": null
+  },
+  {
+    "id": "1765536097.301539",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T18:41:37.301545",
+    "username": null
+  },
+  {
+    "id": "1765536098.742969",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T18:41:38.742981",
+    "username": null
+  },
+  {
+    "id": "1765536703.905558",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:51:43.905563",
+    "username": null
+  },
+  {
+    "id": "1765536732.944046",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:52:12.944050",
+    "username": null
+  },
+  {
+    "id": "1765537048.945306",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T18:57:28.945311",
+    "username": null
+  },
+  {
+    "id": "1765537055.955535",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T18:57:35.955544",
+    "username": null
+  },
+  {
+    "id": "1765537422.529366",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:03:42.529370",
+    "username": null
+  },
+  {
+    "id": "1765537939.619549",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:12:19.619554",
+    "username": null
+  },
+  {
+    "id": "1765538459.316188",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:20:59.316193",
+    "username": null
+  },
+  {
+    "id": "1765538757.794329",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:25:57.794334",
+    "username": null
+  },
+  {
+    "id": "1765539430.033792",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:37:10.033796",
+    "username": null
+  },
+  {
+    "id": "1765539710.568412",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:41:50.568416",
+    "username": null
+  },
+  {
+    "id": "1765539749.990987",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T19:42:29.990998",
+    "username": null
+  },
+  {
+    "id": "1765539754.66151",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T19:42:34.661521",
+    "username": null
+  },
+  {
+    "id": "1765539754.842991",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T19:42:34.842999",
+    "username": null
+  },
+  {
+    "id": "1765539863.78051",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:44:23.780515",
+    "username": null
+  },
+  {
+    "id": "1765539874.95013",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T19:44:34.950140",
+    "username": null
+  },
+  {
+    "id": "1765539880.031311",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T19:44:40.031326",
+    "username": null
+  },
+  {
+    "id": "1765540075.395041",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:47:55.395046",
+    "username": null
+  },
+  {
+    "id": "1765540079.73396",
+    "level": "error",
+    "message": "更新对话列表失败: '<' not supported between instances of 'datetime.datetime' and 'str'",
+    "timestamp": "2025-12-12T19:47:59.733971",
+    "username": null
+  },
+  {
+    "id": "1765540233.516613",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:50:33.516618",
+    "username": null
+  },
+  {
+    "id": "1765540622.543762",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T19:57:02.543767",
+    "username": null
+  },
+  {
+    "id": "1765540625.761757",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251212195702",
+    "timestamp": "2025-12-12T19:57:05.761766",
+    "username": "1"
+  },
+  {
+    "id": "1765540626.148951",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251212195702",
+    "timestamp": "2025-12-12T19:57:06.148958",
+    "username": "1"
+  },
+  {
+    "id": "1765540837.420266",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T20:00:37.420271",
+    "username": null
+  },
+  {
+    "id": "1765542692.699459",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T20:31:32.699478",
+    "username": "test_user"
+  },
+  {
+    "id": "1765542692.892161",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T20:31:32.892165",
+    "username": null
+  },
+  {
+    "id": "1765542698.959485",
+    "level": "error",
+    "message": "创建日程失败: OptimizedStorage.__init__() got an unexpected keyword argument 'base_dir'",
+    "timestamp": "2025-12-12T20:31:38.959502",
+    "username": [
+      true,
+      "test_user_20251212203132"
+    ]
+  },
+  {
+    "id": "1765542701.778491",
+    "level": "info",
+    "message": "用户 (True, 'test_user_20251212203132') 创建了新待办事项：完成项目报告",
+    "timestamp": "2025-12-12T20:31:41.778499",
+    "username": [
+      true,
+      "test_user_20251212203132"
+    ]
+  },
+  {
+    "id": "1765542701.782879",
+    "level": "error",
+    "message": "加载日程失败: OptimizedStorage.__init__() got an unexpected keyword argument 'base_dir'",
+    "timestamp": "2025-12-12T20:31:41.782889",
+    "username": [
+      true,
+      "test_user_20251212203132"
+    ]
+  },
+  {
+    "id": "1765542796.768641",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T20:33:16.768660",
+    "username": "test_user"
+  },
+  {
+    "id": "1765542796.965242",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T20:33:16.965247",
+    "username": null
+  },
+  {
+    "id": "1765542803.401773",
+    "level": "error",
+    "message": "创建日程失败: OptimizedStorage.__init__() got an unexpected keyword argument 'base_dir'",
+    "timestamp": "2025-12-12T20:33:23.401789",
+    "username": [
+      true,
+      "test_user_20251212203316"
+    ]
+  },
+  {
+    "id": "1765542806.325149",
+    "level": "info",
+    "message": "用户 (True, 'test_user_20251212203316') 创建了新待办事项：完成项目报告",
+    "timestamp": "2025-12-12T20:33:26.325159",
+    "username": [
+      true,
+      "test_user_20251212203316"
+    ]
+  },
+  {
+    "id": "1765542806.330649",
+    "level": "error",
+    "message": "加载日程失败: OptimizedStorage.__init__() got an unexpected keyword argument 'base_dir'",
+    "timestamp": "2025-12-12T20:33:26.330660",
+    "username": [
+      true,
+      "test_user_20251212203316"
+    ]
+  },
+  {
+    "id": "1765542860.219983",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T20:34:20.220002",
+    "username": "test_user"
+  },
+  {
+    "id": "1765542860.418838",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T20:34:20.418843",
+    "username": null
+  },
+  {
+    "id": "1765542868.246789",
+    "level": "error",
+    "message": "创建日程失败: OptimizedStorage.__init__() got an unexpected keyword argument 'base_dir'",
+    "timestamp": "2025-12-12T20:34:28.246807",
+    "username": [
+      true,
+      "test_user_20251212203420"
+    ]
+  },
+  {
+    "id": "1765542871.060697",
+    "level": "info",
+    "message": "用户 (True, 'test_user_20251212203420') 创建了新待办事项：完成项目报告",
+    "timestamp": "2025-12-12T20:34:31.060706",
+    "username": [
+      true,
+      "test_user_20251212203420"
+    ]
+  },
+  {
+    "id": "1765542871.065717",
+    "level": "error",
+    "message": "加载日程失败: OptimizedStorage.__init__() got an unexpected keyword argument 'base_dir'",
+    "timestamp": "2025-12-12T20:34:31.065728",
+    "username": [
+      true,
+      "test_user_20251212203420"
+    ]
+  },
+  {
+    "id": "1765542925.664127",
+    "level": "warning",
+    "message": "用户注册失败：用户名 test_user 已存在",
+    "timestamp": "2025-12-12T20:35:25.664144",
+    "username": "test_user"
+  },
+  {
+    "id": "1765542925.863371",
+    "level": "info",
+    "message": "用户 test_user 登录成功",
+    "timestamp": "2025-12-12T20:35:25.863376",
+    "username": null
+  },
+  {
+    "id": "1765542933.160487",
+    "level": "info",
+    "message": "用户 (True, 'test_user_20251212203525') 创建了新日程：团队会议",
+    "timestamp": "2025-12-12T20:35:33.160497",
+    "username": [
+      true,
+      "test_user_20251212203525"
+    ]
+  },
+  {
+    "id": "1765542936.192179",
+    "level": "info",
+    "message": "用户 (True, 'test_user_20251212203525') 创建了新待办事项：完成项目报告",
+    "timestamp": "2025-12-12T20:35:36.192188",
+    "username": [
+      true,
+      "test_user_20251212203525"
+    ]
+  },
+  {
+    "id": "1765543007.488932",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-12T20:36:47.488936",
+    "username": null
+  },
+  {
+    "id": "1765543014.230737",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251212203647",
+    "timestamp": "2025-12-12T20:36:54.230746",
+    "username": "1"
+  },
+  {
+    "id": "1765543014.81739",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251212203647",
+    "timestamp": "2025-12-12T20:36:54.817396",
+    "username": "1"
+  },
+  {
+    "id": "1765543015.562761",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251212203647",
+    "timestamp": "2025-12-12T20:36:55.562768",
+    "username": "1"
+  },
+  {
+    "id": "1765543017.022165",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251212203647",
+    "timestamp": "2025-12-12T20:36:57.022172",
+    "username": "1"
+  },
+  {
+    "id": "1765543021.30483",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251212203647",
+    "timestamp": "2025-12-12T20:37:01.304835",
+    "username": "1"
+  },
+  {
+    "id": "1765543048.429002",
+    "level": "info",
+    "message": "用户 1 创建了新日程：去菜市场买菜",
+    "timestamp": "2025-12-12T20:37:28.429013",
+    "username": "1"
+  },
+  {
+    "id": "1765543068.470972",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251212203647",
+    "timestamp": "2025-12-12T20:37:48.470980",
+    "username": "1"
+  },
+  {
+    "id": "1765684442.007146",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T11:54:02.007146",
+    "username": null
+  },
+  {
+    "id": "1765684446.541945",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251214115402",
+    "timestamp": "2025-12-14T11:54:06.541945",
+    "username": "1"
+  },
+  {
+    "id": "1765684447.000555",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251214115402",
+    "timestamp": "2025-12-14T11:54:07.000555",
+    "username": "1"
+  },
+  {
+    "id": "1765684479.946777",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T11:54:39.946777",
+    "username": null
+  },
+  {
+    "id": "1765684492.59763",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251214115439",
+    "timestamp": "2025-12-14T11:54:52.597630",
+    "username": "1"
+  },
+  {
+    "id": "1765684495.365441",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251214115439",
+    "timestamp": "2025-12-14T11:54:55.365441",
+    "username": "1"
+  },
+  {
+    "id": "1765684513.30316",
+    "level": "info",
+    "message": "用户 1 创建了新日程：上课",
+    "timestamp": "2025-12-14T11:55:13.303160",
+    "username": "1"
+  },
+  {
+    "id": "1765684515.944005",
+    "level": "info",
+    "message": "用户 1 创建了新待办事项：上课",
+    "timestamp": "2025-12-14T11:55:15.944005",
+    "username": "1"
+  },
+  {
+    "id": "1765684529.140134",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251214115439",
+    "timestamp": "2025-12-14T11:55:29.140134",
+    "username": "1"
+  },
+  {
+    "id": "1765685196.635258",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T12:06:36.635258",
+    "username": null
+  },
+  {
+    "id": "1765685357.575351",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T12:09:17.575351",
+    "username": null
+  },
+  {
+    "id": "1765685401.374158",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T12:10:01.374158",
+    "username": null
+  },
+  {
+    "id": "1765687540.201315",
+    "level": "error",
+    "message": "全局未捕获异常: KeyboardInterrupt: \n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\core\\main.py\", line 59, in <module>\n    root.mainloop()\n  File \"C:\\ProgramData\\anaconda3\\envs\\deepseek_chat\\lib\\tkinter\\__init__.py\", line 1429, in mainloop\n    self.tk.mainloop(n)\n",
+    "timestamp": "2025-12-14T12:45:40.201315",
+    "username": null
+  },
+  {
+    "id": "1765687972.501684",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T12:52:52.501684",
+    "username": null
+  },
+  {
+    "id": "1765725731.132691",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T23:22:11.132696",
+    "username": null
+  },
+  {
+    "id": "1765725734.228565",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251214232211",
+    "timestamp": "2025-12-14T23:22:14.228570",
+    "username": "1"
+  },
+  {
+    "id": "1765725734.841164",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251214232211",
+    "timestamp": "2025-12-14T23:22:14.841175",
+    "username": "1"
+  },
+  {
+    "id": "1765725735.499754",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251214232211",
+    "timestamp": "2025-12-14T23:22:15.499762",
+    "username": "1"
+  },
+  {
+    "id": "1765726290.653775",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T23:31:30.653775",
+    "username": null
+  },
+  {
+    "id": "1765727480.194328",
+    "level": "error",
+    "message": "全局未捕获异常: AttributeError: 'UserAuthUI' object has no attribute '_on_login_window_close'\n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\core\\main.py\", line 55, in <module>\n    app = DeepSeekChatUI(root, api, logger_manager)\n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\ui\\chat_ui.py\", line 107, in __init__\n    self.user_auth_ui.show_login_window()\n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\auth\\user_auth_ui.py\", line 24, in show_login_window\n    self.login_window.protocol(\"WM_DELETE_WINDOW\", self._on_login_window_close)\n",
+    "timestamp": "2025-12-14T23:51:20.194328",
+    "username": null
+  },
+  {
+    "id": "1765727509.880117",
+    "level": "error",
+    "message": "全局未捕获异常: AttributeError: 'UserAuthUI' object has no attribute '_on_login_window_close'\n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\core\\main.py\", line 55, in <module>\n    app = DeepSeekChatUI(root, api, logger_manager)\n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\ui\\chat_ui.py\", line 107, in __init__\n    self.user_auth_ui.show_login_window()\n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2\\auth\\user_auth_ui.py\", line 24, in show_login_window\n    self.login_window.protocol(\"WM_DELETE_WINDOW\", self._on_login_window_close)\n",
+    "timestamp": "2025-12-14T23:51:49.880117",
+    "username": null
+  },
+  {
+    "id": "1765727588.214792",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-14T23:53:08.214792",
+    "username": null
+  },
+  {
+    "id": "1765765771.719685",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T10:29:31.719690",
+    "username": null
+  },
+  {
+    "id": "1765765806.126338",
+    "level": "error",
+    "message": "全局未捕获异常: KeyboardInterrupt: \n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2 - 副本\\core\\main.py\", line 59, in <module>\n    root.mainloop()\n    ~~~~~~~~~~~~~^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 1599, in mainloop\n    self.tk.mainloop(n)\n    ~~~~~~~~~~~~~~~~^^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 2069, in __call__\n    def __call__(self, *args):\n    \n",
+    "timestamp": "2025-12-15T10:30:06.126345",
+    "username": null
+  },
+  {
+    "id": "1765766048.684501",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T10:34:08.684507",
+    "username": null
+  },
+  {
+    "id": "1765766690.191811",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T10:44:50.191816",
+    "username": null
+  },
+  {
+    "id": "1765766715.946192",
+    "level": "error",
+    "message": "API请求失败：400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions",
+    "timestamp": "2025-12-15T10:45:15.946211",
+    "username": null
+  },
+  {
+    "id": "1765766724.20209",
+    "level": "info",
+    "message": "用户 1 创建了新待办事项：测试",
+    "timestamp": "2025-12-15T10:45:24.202098",
+    "username": "1"
+  },
+  {
+    "id": "1765766724.460228",
+    "level": "error",
+    "message": "API请求失败：400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions",
+    "timestamp": "2025-12-15T10:45:24.460240",
+    "username": null
+  },
+  {
+    "id": "1765766732.207137",
+    "level": "info",
+    "message": "用户 1 创建了新待办事项：测试",
+    "timestamp": "2025-12-15T10:45:32.207147",
+    "username": "1"
+  },
+  {
+    "id": "1765766749.217138",
+    "level": "info",
+    "message": "更新待办事项管理器会话: 1_20251215104450",
+    "timestamp": "2025-12-15T10:45:49.217144",
+    "username": "1"
+  },
+  {
+    "id": "1765766753.155457",
+    "level": "info",
+    "message": "更新日程管理器会话: 1_20251215104450",
+    "timestamp": "2025-12-15T10:45:53.155462",
+    "username": "1"
+  },
+  {
+    "id": "1765766924.938941",
+    "level": "error",
+    "message": "全局未捕获异常: KeyboardInterrupt: \n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2 - 副本\\core\\main.py\", line 59, in <module>\n    root.mainloop()\n    ~~~~~~~~~~~~~^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 1599, in mainloop\n    self.tk.mainloop(n)\n    ~~~~~~~~~~~~~~~~^^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 2069, in __call__\n    def __call__(self, *args):\n    \n",
+    "timestamp": "2025-12-15T10:48:44.938948",
+    "username": null
+  },
+  {
+    "id": "1765767142.920389",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T10:52:22.920398",
+    "username": null
+  },
+  {
+    "id": "1765767167.634006",
+    "level": "info",
+    "message": "用户 1 创建了新待办事项：测试a",
+    "timestamp": "2025-12-15T10:52:47.634017",
+    "username": "1"
+  },
+  {
+    "id": "1765767167.910915",
+    "level": "error",
+    "message": "API请求失败：400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions",
+    "timestamp": "2025-12-15T10:52:47.910927",
+    "username": null
+  },
+  {
+    "id": "1765767300.82358",
+    "level": "error",
+    "message": "API请求失败：400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions",
+    "timestamp": "2025-12-15T10:55:00.823590",
+    "username": null
+  },
+  {
+    "id": "1765767326.969321",
+    "level": "info",
+    "message": "用户 1 创建了新日程：测试",
+    "timestamp": "2025-12-15T10:55:26.969331",
+    "username": "1"
+  },
+  {
+    "id": "1765767434.807228",
+    "level": "error",
+    "message": "全局未捕获异常: KeyboardInterrupt: \n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2 - 副本\\core\\main.py\", line 59, in <module>\n    root.mainloop()\n    ~~~~~~~~~~~~~^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 1599, in mainloop\n    self.tk.mainloop(n)\n    ~~~~~~~~~~~~~~~~^^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 2069, in __call__\n    def __call__(self, *args):\n    \n",
+    "timestamp": "2025-12-15T10:57:14.807235",
+    "username": null
+  },
+  {
+    "id": "1765767763.808976",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T11:02:43.808980",
+    "username": null
+  },
+  {
+    "id": "1765767911.796465",
+    "level": "error",
+    "message": "全局未捕获异常: KeyboardInterrupt: \n  File \"C:\\Users\\Zaitsev\\Desktop\\chat\\0.2.2 - 副本\\core\\main.py\", line 59, in <module>\n    root.mainloop()\n    ~~~~~~~~~~~~~^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 1599, in mainloop\n    self.tk.mainloop(n)\n    ~~~~~~~~~~~~~~~~^^^\n  File \"C:\\ProgramData\\anaconda3\\Lib\\tkinter\\__init__.py\", line 2069, in __call__\n    def __call__(self, *args):\n    \n",
+    "timestamp": "2025-12-15T11:05:11.796472",
+    "username": null
+  },
+  {
+    "id": "1765768026.853114",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T11:07:06.853119",
+    "username": null
+  },
+  {
+    "id": "1765768266.983926",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T11:11:06.983932",
+    "username": null
+  },
+  {
+    "id": "1765768276.077356",
+    "level": "error",
+    "message": "API请求失败：400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions",
+    "timestamp": "2025-12-15T11:11:16.077371",
+    "username": null
+  },
+  {
+    "id": "1765768296.299141",
+    "level": "info",
+    "message": "用户 1 创建了新日程：测试",
+    "timestamp": "2025-12-15T11:11:36.299152",
+    "username": "1"
+  },
+  {
+    "id": "1765809463.640425",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T22:37:43.640425",
+    "username": null
+  },
+  {
+    "id": "1765810648.623429",
+    "level": "info",
+    "message": "用户 1 登录成功",
+    "timestamp": "2025-12-15T22:57:28.623429",
+    "username": null
+  }
+]

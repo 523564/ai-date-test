@@ -1,0 +1,14 @@
+{
+  "1": {
+    "password": "$2b$12$30heDd4tGxyXKqIUs4xta.DvZG/FgDC4EfJ01k7MchHms5ceWIazy",
+    "email": "",
+    "created_at": "2025-12-11T23:02:17.774257",
+    "last_login": "2025-12-15T22:57:28.621397"
+  },
+  "test_user": {
+    "password": "$2b$12$c0c6wsv/fCB5NAfYEcJg.O5WFSdpNPyozI4ZDYFGZxN2AAv5dEiKW",
+    "email": "",
+    "created_at": "2025-12-12T17:44:22.015357",
+    "last_login": "2025-12-12T20:35:25.862122"
+  }
+}

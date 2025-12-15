@@ -1,0 +1,20 @@
+{
+  "test": {
+    "password": "$2b$12$zq1WiyuxS9XR0/6XCTGBUe9enE9auM33Db5L09BacFxBqKj0u7ys6",
+    "email": "",
+    "created_at": "2025-12-11T13:19:44.179911",
+    "last_login": "2025-12-11T18:49:25.928471"
+  },
+  "1": {
+    "password": "$2b$12$Jm/ZvdeQTYykm956xi8jGuxdKL253kFOLKxpyRqEK25/d6xg2DlUu",
+    "email": "",
+    "created_at": "2025-12-11T18:52:31.611231",
+    "last_login": "2025-12-11T20:28:18.531274"
+  },
+  "test_user": {
+    "password": "$2b$12$sN3xjE8yFkVhtDpfnJOKle6JoDezRsU2De9uw3mHWWW196Do.pXUO",
+    "email": "",
+    "created_at": "2025-12-11T19:38:53.879934",
+    "last_login": "2025-12-11T19:40:57.386889"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "last_updated": "2025-12-15T22:57:40.150107",
+  "current_conversation_id": "a5ae7052-7cda-4aec-b31a-68e557dc2b19",
+  "conversations": [
+    "a5ae7052-7cda-4aec-b31a-68e557dc2b19",
+    "aae47076-4ac0-4b35-bf06-d12eacf50193",
+    "39de106a-98df-4ab3-b63c-003a3dd00ac6"
+  ],
+  "chat_histories": [
+    {
+      "id": "a5ae7052-7cda-4aec-b31a-68e557dc2b19",
+      "title": "新对话",
+      "last_updated": "2025-12-15T10:52:32.824091",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "你好！我是DeepSeek AI助手，有什么可以帮助你的吗？",
+          "timestamp": "2025-12-15T10:52:32.824076"
+        },
+        {
+          "role": "user",
+          "content": "测试12",
+          "timestamp": "2025-12-15T10:54:57.097463"
+        },
+        {
+          "role": "user",
+          "content": "测试12",
+          "timestamp": "2025-12-15T11:02:50.702845"
+        },
+        {
+          "role": "user",
+          "content": "测试",
+          "timestamp": "2025-12-15T11:11:33.408050"
+        }
+      ]
+    },
+    {
+      "id": "aae47076-4ac0-4b35-bf06-d12eacf50193",
+      "title": "新对话",
+      "last_updated": "2025-12-15T10:52:33.385044",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "你好！我是DeepSeek AI助手，有什么可以帮助你的吗？",
+          "timestamp": "2025-12-15T10:52:33.385025"
+        },
+        {
+          "role": "user",
+          "content": "测试a",
+          "timestamp": "2025-12-15T10:52:43.960740"
+        },
+        {
+          "role": "user",
+          "content": "测试",
+          "timestamp": "2025-12-15T10:55:24.099175"
+        },
+        {
+          "role": "assistant",
+          "content": "已为您创建日程：\n标题：测试\n开始时间：2025-12-15T10:55:24.180177\n\n\n你好！我在这里呢！😊 \n\n看起来你是在测试我的响应功能，对吗？无论你是想测试我的反应速度、回答质量，还是想了解我能做什么，我都很乐意帮助你！\n\n我可以：\n- 回答各种问题\n- 协助写作和创作\n- 帮助分析和解决问题\n- 进行对话交流\n- 处理文件内容（支持图像、PDF、Word、Excel等格式）\n\n有什么具体想测试的功能，或者有什么问题想问我吗？我会认真为你解答的！✨",
+          "timestamp": "2025-12-15T10:55:33.676883"
+        },
+        {
+          "role": "user",
+          "content": "测试",
+          "timestamp": "2025-12-15T11:02:57.680375"
+        },
+        {
+          "role": "user",
+          "content": "测试",
+          "timestamp": "2025-12-15T11:11:13.160219"
+        },
+        {
+          "role": "assistant",
+          "content": "已为您创建日程：\n标题：测试\n开始时间：2025-12-15T11:11:33.478570\n\n\n你好！很高兴见到你！😊\n\n我是DeepSeek，一个热心的AI助手，由深度求索公司创造。我可以帮你解答各种问题，无论是学习、工作、生活还是创意方面的问题，我都很乐意协助你！\n\n比如：\n- 回答知识性问题\n- 协助写作和编辑\n- 代码编程帮助\n- 分析和解决问题\n- 创意灵感激发\n- 文档处理（支持上传图像、PDF、Word、Excel等文件）\n\n有什么我可以为你做的吗？请随时告诉我你的需求！✨",
+          "timestamp": "2025-12-15T11:11:43.201142"
+        }
+      ]
+    },
+    {
+      "id": "39de106a-98df-4ab3-b63c-003a3dd00ac6",
+      "title": "新对话",
+      "last_updated": "2025-12-15T10:52:33.563874",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "你好！我是DeepSeek AI助手，有什么可以帮助你的吗？",
+          "timestamp": "2025-12-15T10:52:33.563861"
+        },
+        {
+          "role": "assistant",
+          "content": "API请求失败：400 Client Error: Bad Request for url: https://api.deepseek.com/v1/chat/completions",
+          "timestamp": "2025-12-15T11:11:16.083454"
+        }
+      ]
+    }
+  ]
+}

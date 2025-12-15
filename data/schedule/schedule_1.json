@@ -1,0 +1,84 @@
+[
+  {
+    "id": "example-1",
+    "title": "项目会议",
+    "description": "讨论项目进展和下一步计划",
+    "start_time": "2025-12-15T14:00:00",
+    "end_time": "2025-12-15T15:30:00",
+    "location": "会议室A",
+    "reminder": null,
+    "created_at": "2025-12-11T18:52:47.309272"
+  },
+  {
+    "id": "example-2",
+    "title": "健身时间",
+    "description": "每周健身计划",
+    "start_time": "2025-12-16T18:00:00",
+    "end_time": "2025-12-16T19:30:00",
+    "location": "健身房",
+    "reminder": null,
+    "created_at": "2025-12-11T18:52:47.309283"
+  },
+  {
+    "id": "7b32fb88-decc-4fd4-bdbc-d87126fe0090",
+    "title": "测试",
+    "description": "",
+    "start_time": "",
+    "end_time": "",
+    "location": "",
+    "reminder": null,
+    "created_at": "2025-12-11T20:02:49.529796"
+  },
+  {
+    "id": "9ece34f9-d6ac-49ba-a947-4414a9bfbf2b",
+    "created_at": "2025-12-12T20:37:28.427078",
+    "updated_at": "2025-12-12T20:37:28.427090",
+    "title": "去菜市场买菜",
+    "start_time": "2024-10-24T16:00:00",
+    "end_time": "2024-10-24T17:00:00",
+    "description": "明天下午四点去菜市场买菜",
+    "location": "菜市场",
+    "user_id": "1",
+    "is_all_day": false,
+    "reminders": []
+  },
+  {
+    "id": "3ad32742-9a6c-4844-94d4-918119751cab",
+    "created_at": "2025-12-14T11:55:13.300632",
+    "updated_at": "2025-12-14T11:55:13.300632",
+    "title": "上课",
+    "start_time": "2024-12-03T10:00:00+08:00",
+    "end_time": null,
+    "description": "明天上午十点去上课",
+    "location": null,
+    "user_id": "1",
+    "is_all_day": false,
+    "reminders": []
+  },
+  {
+    "id": "6d48bfbc-bc91-4f4b-8683-30150e7ff537",
+    "created_at": "2025-12-15T10:55:26.967330",
+    "updated_at": "2025-12-15T10:55:26.967344",
+    "title": "测试",
+    "start_time": "2025-12-15T10:55:24.180177",
+    "end_time": "",
+    "description": "",
+    "location": "",
+    "user_id": "1",
+    "is_all_day": false,
+    "reminders": []
+  },
+  {
+    "id": "000950fb-c68c-4aeb-bc0d-cd6ac7efc4a2",
+    "created_at": "2025-12-15T11:11:36.297494",
+    "updated_at": "2025-12-15T11:11:36.297509",
+    "title": "测试",
+    "start_time": "2025-12-15T11:11:33.478570",
+    "end_time": "",
+    "description": "",
+    "location": "",
+    "user_id": "1",
+    "is_all_day": false,
+    "reminders": []
+  }
+]

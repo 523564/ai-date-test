@@ -1,0 +1,18 @@
+[
+  {
+    "id": "3d09baad-c8b0-4232-9cbb-c2192348b2a7",
+    "created_at": "2025-12-12T20:35:33.159060",
+    "updated_at": "2025-12-12T20:35:33.159074",
+    "title": "团队会议",
+    "start_time": "2023-10-27T15:00:00",
+    "end_time": "",
+    "description": "",
+    "location": "",
+    "user_id": [
+      true,
+      "test_user_20251212203525"
+    ],
+    "is_all_day": false,
+    "reminders": []
+  }
+]

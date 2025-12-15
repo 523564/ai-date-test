@@ -1,0 +1,17 @@
+{
+  "last_updated": "2025-12-11T17:50:18.294870",
+  "conversations": [
+    {
+      "id": "baee6967-76cb-451b-94a9-174de611278f",
+      "title": "新对话",
+      "last_updated": "2025-12-11T17:50:18.120652",
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "你好！我是DeepSeek AI助手，有什么可以帮助你的吗？",
+          "timestamp": "2025-12-11T17:50:18.120631"
+        }
+      ]
+    }
+  ]
+}
